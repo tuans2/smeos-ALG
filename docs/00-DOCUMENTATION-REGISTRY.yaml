@@ -1298,6 +1298,76 @@ documents:
     dependencies: ["docs/kien-truc/TRANG_THAI.md", "prisma/schema.prisma"]
     supersedes: []
 
+  - id: "DOC-05-EXTRACTION-GREETING-EXISTING-ARCHITECTURE"
+    path: "docs/extraction/EXISTING_ARCHITECTURE.md"
+    title: "Thẻ chào — Kiến trúc hiện tại trong ALG (Giai đoạn 1 tách sản phẩm độc lập, 14/11/2026)"
+    domain: "Greeting Card (Thẻ chào) — Standalone Extraction"
+    layer: "Level 5"
+    purpose: "Khảo sát mã thật: bản chất tính năng, quy mô, phân lớp, bề mặt người dùng, xác thực, tác vụ nền, tích hợp; đầu vào để PO duyệt kiến trúc sản phẩm độc lập, không phải SSOT của ALG"
+    status: "DRAFT"
+    authority: "None"
+    canonical: false
+    ssot: false
+    owner: "Product Owner"
+    dependencies: ["docs/kien-truc/HIEN_TRANG_THE_CHAO.md", "prisma/schema.prisma"]
+    supersedes: []
+
+  - id: "DOC-05-EXTRACTION-GREETING-DEPENDENCY-MAP"
+    path: "docs/extraction/DEPENDENCY_MAP.md"
+    title: "Thẻ chào — Bản đồ phụ thuộc (Giai đoạn 1 tách sản phẩm độc lập, 14/11/2026)"
+    domain: "Greeting Card (Thẻ chào) — Standalone Extraction"
+    layer: "Level 5"
+    purpose: "Phụ thuộc đi ra/đi vào giữa Thẻ chào và các module ALG, gói npm, biến môi trường, giá trị gắn cứng; đầu vào để PO duyệt kiến trúc sản phẩm độc lập, không phải SSOT của ALG"
+    status: "DRAFT"
+    authority: "None"
+    canonical: false
+    ssot: false
+    owner: "Product Owner"
+    dependencies: ["docs/kien-truc/HIEN_TRANG_THE_CHAO.md", "prisma/schema.prisma"]
+    supersedes: []
+
+  - id: "DOC-05-EXTRACTION-GREETING-BUSINESS-LOGIC-SPEC"
+    path: "docs/extraction/BUSINESS_LOGIC_SPEC.md"
+    title: "Thẻ chào — Đặc tả nghiệp vụ và luồng cần bảo toàn (Giai đoạn 1 tách sản phẩm độc lập, 14/11/2026)"
+    domain: "Greeting Card (Thẻ chào) — Standalone Extraction"
+    layer: "Level 5"
+    purpose: "Danh sách luồng và bất biến nghiệp vụ phải giữ nguyên khi tách sản phẩm độc lập; đầu vào để PO duyệt kiến trúc sản phẩm độc lập, không phải SSOT của ALG"
+    status: "DRAFT"
+    authority: "None"
+    canonical: false
+    ssot: false
+    owner: "Product Owner"
+    dependencies: ["docs/kien-truc/HIEN_TRANG_THE_CHAO.md", "prisma/schema.prisma"]
+    supersedes: []
+
+  - id: "DOC-05-EXTRACTION-GREETING-DATABASE-MAPPING"
+    path: "docs/extraction/DATABASE_MAPPING.md"
+    title: "Thẻ chào — Ánh xạ cơ sở dữ liệu (Giai đoạn 1 tách sản phẩm độc lập, 14/11/2026)"
+    domain: "Greeting Card (Thẻ chào) — Standalone Extraction"
+    layer: "Level 5"
+    purpose: "11 bảng greeting_*, khoá ngoại qua ranh giới, bảng ALG dùng chung, cấu hình trong organizations.settings, điểm khó khi di chuyển dữ liệu; đầu vào để PO duyệt kiến trúc sản phẩm độc lập, không phải SSOT của ALG"
+    status: "DRAFT"
+    authority: "None"
+    canonical: false
+    ssot: false
+    owner: "Product Owner"
+    dependencies: ["docs/kien-truc/HIEN_TRANG_THE_CHAO.md", "prisma/schema.prisma"]
+    supersedes: []
+
+  - id: "DOC-05-EXTRACTION-GREETING-RISK-ASSESSMENT"
+    path: "docs/extraction/EXTRACTION_RISK_ASSESSMENT.md"
+    title: "Thẻ chào — Đánh giá rủi ro tách và đề xuất hướng đi (Giai đoạn 1 tách sản phẩm độc lập, 14/11/2026)"
+    domain: "Greeting Card (Thẻ chào) — Standalone Extraction"
+    layer: "Level 5"
+    purpose: "Kết luận khảo sát, quyết định cần PO chốt, sổ rủi ro, chiến lược tách, nhật ký kiểm chứng; đầu vào để PO duyệt kiến trúc sản phẩm độc lập, không phải SSOT của ALG"
+    status: "DRAFT"
+    authority: "None"
+    canonical: false
+    ssot: false
+    owner: "Product Owner"
+    dependencies: ["docs/kien-truc/HIEN_TRANG_THE_CHAO.md", "prisma/schema.prisma"]
+    supersedes: []
+
   # =========================================================================
   # ARCHIVED / HISTORICAL / MERGED DOCUMENTS (NON-AUTHORITATIVE)
   # =========================================================================
