@@ -107,7 +107,7 @@ Mỗi bước kết thúc bằng một cổng kiểm chứng có số liệu, gh
 | 14/11/2026 | `npm test` lần 2, biến giả giống CI, chưa có PostgreSQL | 864/875 tệp đạt; 11 tệp (35 ca) đỏ vì các ca này truy vấn CSDL thật |
 | 14/11/2026 | Dựng PostgreSQL 16 cục bộ như CI: `npm run db:deploy` trên `alg`, `prisma db push` trên `alg_test`, `npm run db:seed` | Đạt; mọi migration áp được |
 | 14/11/2026 | `npm test` lần 3, có CSDL cục bộ — **số liệu nền chính thức** | **875/875 tệp, 5.276/5.276 ca đạt** |
-| 14/11/2026 | `npm run test:tenant` (311 tệp) trên `alg_test` | Đang chạy tại thời điểm commit (chạy tuần tự, chậm vì máy này bật ghi đĩa đồng bộ); kết quả bổ sung ở commit kế tiếp |
+| 14/11/2026 | `npm run test:tenant` trên `alg_test` — **số liệu nền chính thức** | **310/310 tệp, 1.325/1.325 ca đạt** (41 phút 32 giây) |
 | 14/11/2026 | `node scripts/check-docs.mjs` sau khi thêm 5 tài liệu và mục đăng ký | Đạt |
 
 Các cổng không áp dụng cho thay đổi chỉ-tài-liệu này và chưa chạy: typecheck, lint ratchet, UX lint, `test:platform`, build, E2E.
