@@ -78,6 +78,7 @@ Mỗi bước kết thúc bằng một cổng kiểm chứng có số liệu, gh
   - *Expo / React Native*: trải nghiệm gốc, dùng lại `domain/` và hợp đồng zod, phải dựng lại màn hình (giới hạn ở luồng nhân viên cốt lõi).
   - *Capacitor*: dùng lại giao diện web hiện có, rẻ hơn, nhưng phụ thuộc mức độ phù hợp di động của 282 thành phần hiện tại và chịu rủi ro R7.
   - Nghiêng sơ bộ về Expo cho app nhân viên gọn, vì luồng dùng nhiều camera và thông báo đẩy; **chưa phải quyết định**.
+  - **Cập nhật 15/11/2026:** sau khi đo giao diện nhân viên trên điện thoại giả lập, Giai đoạn 2 chọn Capacitor. Xem [`../architecture/TECHNOLOGY_DECISIONS.md`](../architecture/TECHNOLOGY_DECISIONS.md) §3.
 - **Hạ tầng riêng**: kho S3, Redis, cron, giám sát lỗi, sao lưu CSDL, ba môi trường dev / staging / production.
 
 ## 6. Bảo vệ ALG (Giai đoạn 8)

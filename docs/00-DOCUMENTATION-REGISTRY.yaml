@@ -1368,6 +1368,62 @@ documents:
     dependencies: ["docs/kien-truc/HIEN_TRANG_THE_CHAO.md", "prisma/schema.prisma"]
     supersedes: []
 
+  - id: "DOC-05-STANDALONE-GREETING-SYSTEM-ARCHITECTURE"
+    path: "docs/architecture/SYSTEM_ARCHITECTURE.md"
+    title: "Sản phẩm Thẻ chào độc lập — Kiến trúc hệ thống (Giai đoạn 2, 15/11/2026)"
+    domain: "Greeting Card (Thẻ chào) — Standalone Extraction"
+    layer: "Level 5"
+    purpose: "Cấu trúc repo, module, dữ liệu, xác thực, kho tệp, tác vụ nền, môi trường, giám sát và sao lưu của sản phẩm độc lập; đề xuất cho repo tuans2/TheChaoSP, không phải kiến trúc của ALG"
+    status: "DRAFT"
+    authority: "None"
+    canonical: false
+    ssot: false
+    owner: "Product Owner"
+    dependencies: ["docs/extraction/EXTRACTION_RISK_ASSESSMENT.md"]
+    supersedes: []
+
+  - id: "DOC-05-STANDALONE-GREETING-TECHNOLOGY-DECISIONS"
+    path: "docs/architecture/TECHNOLOGY_DECISIONS.md"
+    title: "Sản phẩm Thẻ chào độc lập — Quyết định công nghệ (Giai đoạn 2, 15/11/2026)"
+    domain: "Greeting Card (Thẻ chào) — Standalone Extraction"
+    layer: "Level 5"
+    purpose: "Lựa chọn nền tảng, kiến trúc di động (Capacitor so với Expo, có số đo), xác thực di động, thanh toán và tuân thủ cửa hàng, hạ tầng; đề xuất cho repo tuans2/TheChaoSP, không phải kiến trúc của ALG"
+    status: "DRAFT"
+    authority: "None"
+    canonical: false
+    ssot: false
+    owner: "Product Owner"
+    dependencies: ["docs/extraction/EXTRACTION_RISK_ASSESSMENT.md"]
+    supersedes: []
+
+  - id: "DOC-05-STANDALONE-GREETING-INTEGRATION-BOUNDARIES"
+    path: "docs/architecture/INTEGRATION_BOUNDARIES.md"
+    title: "Sản phẩm Thẻ chào độc lập — Ranh giới tích hợp (Giai đoạn 2, 15/11/2026)"
+    domain: "Greeting Card (Thẻ chào) — Standalone Extraction"
+    layer: "Level 5"
+    purpose: "Ranh giới với ALG, hợp đồng API, dịch vụ bên ngoài, điểm mở rộng cho phần hoãn, liên kết sâu; đề xuất cho repo tuans2/TheChaoSP, không phải kiến trúc của ALG"
+    status: "DRAFT"
+    authority: "None"
+    canonical: false
+    ssot: false
+    owner: "Product Owner"
+    dependencies: ["docs/extraction/EXTRACTION_RISK_ASSESSMENT.md"]
+    supersedes: []
+
+  - id: "DOC-05-STANDALONE-GREETING-SCALABILITY-STRATEGY"
+    path: "docs/architecture/SCALABILITY_STRATEGY.md"
+    title: "Sản phẩm Thẻ chào độc lập — Chiến lược mở rộng (Giai đoạn 2, 15/11/2026)"
+    domain: "Greeting Card (Thẻ chào) — Standalone Extraction"
+    layer: "Level 5"
+    purpose: "Hình dạng tải, đa tổ chức, trang khách, CSDL, tệp, ngưỡng theo dõi; đề xuất cho repo tuans2/TheChaoSP, không phải kiến trúc của ALG"
+    status: "DRAFT"
+    authority: "None"
+    canonical: false
+    ssot: false
+    owner: "Product Owner"
+    dependencies: ["docs/extraction/EXTRACTION_RISK_ASSESSMENT.md"]
+    supersedes: []
+
   # =========================================================================
   # ARCHIVED / HISTORICAL / MERGED DOCUMENTS (NON-AUTHORITATIVE)
   # =========================================================================
